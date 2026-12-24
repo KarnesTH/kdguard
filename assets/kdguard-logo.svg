@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="334" height="78" viewBox="0 0 334 78" role="img" aria-label="kdguard">
+    <style>
+        @media (prefers-color-scheme: light) {
+        .fg { stroke: #0c0a11; }
+        .accent { stroke: #b210f2; }
+        }
+    </style>
+    <g transform="translate(3.87 4.87) scale(0.5333)" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="4" width="120" height="120" rx="28" fill="#14111c" stroke="#251f33" stroke-width="3"/>
+        <path d="M28 58 C28 36 43 22 64 22 C85 22 100 36 100 58 V84 C100 92 82 104 64 108 C46 104 28 92 28 84 Z"
+              fill="#322a44" stroke="#8c869c" stroke-width="3"/>
+        <path d="M64 22 V48 M64 76 V108" fill="none" stroke="#8c869c" stroke-width="3"/>
+        <rect x="21" y="48" width="86" height="28" rx="14" fill="#0c0a11" stroke="#c84cff" stroke-width="5"/>
+        <path d="M43 62 H43.01 M57 62 H57.01 M71 62 H71.01" fill="none" stroke="#f0ecf5" stroke-width="9"/>
+        <path d="M85 55.5 V68.5" fill="none" stroke="#c84cff" stroke-width="5"/>
+        <path d="M46 86 V90 M82 86 V90 M54 89 V94 M74 89 V94" fill="none" stroke="#8c869c" stroke-width="4"/>
+    </g>
+    <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <g class="fg" stroke="#f0ecf5">
+            <path d="M92 17 V59 M113 32 L95 47 M102 42 L114 59"/>
+            <circle cx="136" cy="46" r="13"/>
+            <path d="M149 17 V59"/>
+        </g>
+        <g class="accent" stroke="#c84cff">
+            <circle cx="174" cy="46" r="13"/>
+            <path d="M187 33 V60 A13 13 0 0 1 163 67"/>
+            <path d="M202 33 V46 A13 13 0 0 0 228 46 M228 33 V59"/>
+            <circle cx="253" cy="46" r="13"/>
+            <path d="M266 33 V59"/>
+            <path d="M281 33 V59 M281 46 A13 13 0 0 1 292 33.2"/>
+            <circle cx="314" cy="46" r="13"/>
+            <path d="M327 17 V59"/>
+        </g>
+    </g>
+</svg>
